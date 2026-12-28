@@ -1,0 +1,7 @@
+export function Navi(){
+    return(
+        <>
+        
+        </>
+    )
+}
